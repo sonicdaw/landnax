@@ -48,7 +48,7 @@ https://www.pcmini.jp/manual/pc-8001-manual/pc-8001-stting/gamepad/
 `cas_wav` フォルダの音声データは、`landnax_m_all` のデータを使用し、以下のツールで生成しました。
 
 - [PC-8001 関連ツール](https://upd780c1.g1.xrea.com/pc-8001/index.html)
-- [pcm8001_r7_8.lzh](https://upd780c1.g1.xrea.com/pc-8001/bin/pcm8001_r7_8.lzh)
+- pcm8001_r7_7.lzh
 
 ## Files
 landnax: N-BASIC プログラム (起動用)  
